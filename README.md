@@ -98,7 +98,7 @@ on their own branch.
 You'll notice that your repository already has two branches called `alice` and `bob`.
 
 - [ ] Checkout the `alice` branch.
-
+- 
 - [ ] Attempt to merge the `bob` branch into the `alice` branch using either IntelliJ or the Terminal.
   - You will be prompted to resolve a merge conflict. To do this, you will need to pick and choose which
   parts of each recipe to keep.
@@ -157,3 +157,4 @@ previous task. GitHub as additional information about how its interface helps fa
 conflicts:
 
 https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/resolving-a-merge-conflict-on-github
+just added this line
